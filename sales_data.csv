@@ -1,0 +1,6 @@
+OrderID,Product,Category,Quantity,Price,Date,Region
+1,Chair,Furniture,5,50,2026-01-01,North
+2,Desk,Furniture,3,150,2026-01-02,South
+3,Laptop,Electronics,2,800,2026-01-03,North
+4,Headphones,Electronics,10,100,2026-01-04,East
+5,Pen Set,Stationery,50,5,2026-01-05,West
